@@ -1,0 +1,53 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+:root {    
+   --maincolor:rgb(225, 198, 10);
+   --secondarycolor:red;
+}
+body {
+    font-family: cairo !important;
+    height: 2500px;
+}
+a {
+    text-decoration: none !important;
+    color: black !important;
+}
+.top-header {
+    background-color: var(--maincolor);
+}
+.left-header a {
+    margin-left: 20px;
+    border-left: 1px solid black;
+    padding-left: 15px;
+    transition: all 0.3s;
+}
+.left-header a:hover {
+    color: var(--secondarycolor) !important;
+}
+.menu-icon {
+    border-radius: 3px !important;
+    box-shadow: none !important;
+}
+.nav-link {
+    font-weight: 600 !important;
+}
+.button-header {
+    box-shadow: 3px 3px 3px #ccc;
+}
+/* jjjjjjj */
+.categories {
+    margin-top: 50px;
+}
+.cat img {
+    transition: all 0.3s;
+}
+.cat:hover img {
+    scale: 1.1;
+
+}
+.section-title {
+margin-bottom: 30px;
+font-family: cairo;
+font-weight: bold;
+}
